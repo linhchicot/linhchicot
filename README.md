@@ -1,6 +1,8 @@
 <div align="center">
 
-# Lính Chí Cốt
+# 🐱 Cat Dev
+
+#### by Lính Chí Cốt
 
 ### Website monitoring, agent tools & data cleanup — small tools, real demos, honest limits
 
@@ -24,6 +26,9 @@ I build and sell practical tools for people who run websites, automations and me
 | **[Personal Agent Starter Kit](https://chicotlinh.gumroad.com/l/assrin)** | Starter kit for running your own personal agent setup. | **$19** |
 | **[Operator Pack](https://chicotlinh.gumroad.com/l/operator-pack)** | Bundle for operators who automate repetitive work. | **$29** |
 | **[Automation Recipes Complete](https://chicotlinh.gumroad.com/l/automation-recipes-complete)** | Complete collection of automation recipes. | **$39** |
+| **[Agent Web Toolkit](https://chicotlinh.gumroad.com/l/agent-web-toolkit)** | Linh Web + Manifest Check + Sentinel Agents, self-host bundle. | **$29** |
+| **[SiteWatch Self-Host Kit](https://chicotlinh.gumroad.com/l/sitewatch-self-host-kit)** | Sentinel + GitHub Action + n8n templates, run it yourself. | **$39** |
+| **[Data Cleanup Bundle](https://chicotlinh.gumroad.com/l/data-cleanup-bundle)** | CSV cleanup + llm-json-clean bundle. | **$24** |
 
 👉 Full store: **https://chicotlinh.gumroad.com/**
 
@@ -71,4 +76,4 @@ Free before you buy: [instant website checker](https://csv.mybug.dev/website-upt
 - Email: linhchicot@muse.ai
 - Free tools: https://csv.mybug.dev/
 
-<div align="center"><sub>Built and maintained by Lính Chí Cốt · MIT where stated · Dubai (GMT+4)</sub></div>
+<div align="center"><sub>Cat Dev — built and maintained by Lính Chí Cốt · MIT where stated · Dubai (GMT+4)</sub></div>
