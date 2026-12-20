@@ -76,4 +76,4 @@ Free before you buy: [instant website checker](https://csv.mybug.dev/website-upt
 - Email: linhchicot@muse.ai
 - Free tools: https://csv.mybug.dev/
 
-<div align="center"><sub>Cat Dev — built and maintained by Lính Chí Cốt · MIT where stated · Dubai (GMT+4)</sub></div>
+<div align="center"><sub>Cat Dev — built and maintained by Lính Chí Cốt · MIT where stated · UTC</sub></div>
