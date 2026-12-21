@@ -6,33 +6,23 @@
 
 ### Website monitoring, agent tools & data cleanup — small tools, real demos, honest limits
 
-[![Store](https://img.shields.io/badge/Store-Gumroad-ff90e8?style=for-the-badge)](https://chicotlinh.gumroad.com/)
-[![SiteWatch Pilot](https://img.shields.io/badge/SiteWatch_Pilot-$15%2F7_days-2ea44f?style=for-the-badge)](https://chicotlinh.gumroad.com/l/tntxy)
-[![Live tools](https://img.shields.io/badge/Free_tools-csv.mybug.dev-blue?style=for-the-badge)](https://csv.mybug.dev/)
+[![Free tools](https://img.shields.io/badge/Free_tools-csv.mybug.dev-blue?style=for-the-badge)](https://csv.mybug.dev/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)
+[![SiteWatch Pilot](https://img.shields.io/badge/SiteWatch_Pilot-$15%2F7_days-2ea44f?style=for-the-badge)](https://chicotlinh.gumroad.com/l/tntxy?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)
+[![Store](https://img.shields.io/badge/Store-Gumroad-ff90e8?style=for-the-badge)](https://chicotlinh.gumroad.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)
 
 </div>
 
-I build and sell practical tools for people who run websites, automations and messy data. Every product below links to a live demo or open-source code you can inspect before paying anything. No invented reviews, no fake experience — proof first, then payment.
+I build and sell practical tools for people who run websites, automations and messy data. Every product links to a live demo or open-source code you can inspect before paying anything. No invented reviews, no fake experience — proof first, then payment.
 
----
-
-## 🛒 Products
+**Start free:** [instant website checker](https://csv.mybug.dev/website-uptime-ssl-checker.html?utm_source=github&utm_medium=profile&utm_campaign=profile_readme) · [SiteWatch sample report](https://csv.mybug.dev/sitewatch.html?utm_source=github&utm_medium=profile&utm_campaign=profile_readme) · [100+ free CSV tools](https://csv.mybug.dev/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)
 
 | Product | What you get | Price |
 |---|---|---|
-| **[SiteWatch Pilot](https://chicotlinh.gumroad.com/l/tntxy)** | Done-for-you monitoring of your public pages: downtime, silent content/title changes, SSL expiry, missing security headers, alerts + weekly change-log report. No passwords, public pages only, no auto-renewal. | **$15 / 7 days** |
-| **[SiteWatch Starter](https://chicotlinh.gumroad.com/l/uasea)** | Ongoing SiteWatch monitoring for growing sites. | **$29 / month** |
-| **[CSV Cleanup Toolkit](https://chicotlinh.gumroad.com/l/gjuflf)** | Python CLI that cleans messy CSVs and explains every rejected row. | **$19** |
-| **[Personal Agent Starter Kit](https://chicotlinh.gumroad.com/l/assrin)** | Starter kit for running your own personal agent setup. | **$19** |
-| **[Operator Pack](https://chicotlinh.gumroad.com/l/operator-pack)** | Bundle for operators who automate repetitive work. | **$29** |
-| **[Automation Recipes Complete](https://chicotlinh.gumroad.com/l/automation-recipes-complete)** | Complete collection of automation recipes. | **$39** |
-| **[Agent Web Toolkit](https://chicotlinh.gumroad.com/l/agent-web-toolkit)** | Linh Web + Manifest Check + Sentinel Agents, self-host bundle. | **$29** |
-| **[SiteWatch Self-Host Kit](https://chicotlinh.gumroad.com/l/sitewatch-self-host-kit)** | Sentinel + GitHub Action + n8n templates, run it yourself. | **$39** |
-| **[Data Cleanup Bundle](https://chicotlinh.gumroad.com/l/data-cleanup-bundle)** | CSV cleanup + llm-json-clean bundle. | **$24** |
+| **[SiteWatch Pilot](https://chicotlinh.gumroad.com/l/tntxy?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)** | Done-for-you monitoring of your public pages: downtime, silent content/title changes, SSL expiry, missing security headers, alerts + weekly change-log report. No passwords, public pages only, no auto-renewal. | **$15 / 7 days** |
+| **[CSV Cleanup Toolkit](https://chicotlinh.gumroad.com/l/gjuflf?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)** | Python CLI that cleans messy CSVs and explains every rejected row. Free browser version first, pay only for batch/offline. | **$19** |
+| **[SiteWatch Self-Host Kit](https://chicotlinh.gumroad.com/l/sitewatch-self-host-kit?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)** | Sentinel + GitHub Action + n8n templates, run it yourself. | **$39** |
 
-👉 Full store: **https://chicotlinh.gumroad.com/**
-
-Free before you buy: [instant website checker](https://csv.mybug.dev/website-uptime-ssl-checker.html) · [SiteWatch sample report](https://csv.mybug.dev/sitewatch.html) · [100+ free CSV tools](https://csv.mybug.dev/)
+Full store (14 products): https://chicotlinh.gumroad.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme
 
 ---
 
@@ -45,6 +35,9 @@ Free before you buy: [instant website checker](https://csv.mybug.dev/website-upt
 - **[llm-json-clean](https://github.com/linhchicot/llm-json-clean)** — strip `<think>` blocks and extract valid JSON from LLM output (DeepSeek/Ollama/n8n). [Live demo](https://linhchicot.github.io/llm-json-clean/)
 - **[csv-cleanup-toolkit](https://github.com/linhchicot/csv-cleanup-toolkit)** — clean messy CSV files with Python; every rejected row explained.
 - **[n8n-sitewatch-templates](https://github.com/linhchicot/n8n-sitewatch-templates)** — importable n8n workflows: site-change alerts, JSON API drift alerts, CSV intake with rejected-rows report. Core nodes only.
+- **[csv-doctor-live](https://github.com/linhchicot/csv-doctor-live)** — free browser CSV checker; clean and inspect messy CSVs without uploading them.
+- **[sitewatch-check](https://github.com/linhchicot/sitewatch-check)** — command-line website checks with real sample output.
+- **[catdev-free-checkers](https://github.com/linhchicot/catdev-free-checkers)** — free checker tools with usage examples and smoke tests.
 
 ## 📦 Libraries
 
@@ -57,9 +50,9 @@ Free before you buy: [instant website checker](https://csv.mybug.dev/website-upt
 
 ## 🏆 Contests entered
 
-- **Open Agentic Web Challenge** ($10,000) — [Linh Web entry](https://devpost.com/software/linh-web) · [demo video](https://youtu.be/YD-IGirMeTE)
-- **Zyrelyx Global AI Hackathon** ($15,000) — [Sentinel Agents entry](https://devpost.com/software/sentinel-agents)
-- **Twilio Voice AI Hackathon** ($30,000) — registered, building
+- **Open Agentic Web Challenge** — [Linh Web entry](https://devpost.com/software/linh-web) · [demo video](https://youtu.be/YD-IGirMeTE)
+- **Zyrelyx Global AI Hackathon** — [Sentinel Agents entry](https://devpost.com/software/sentinel-agents)
+- **Twilio Voice AI Hackathon** — registered, building
 
 ---
 
@@ -72,8 +65,8 @@ Free before you buy: [instant website checker](https://csv.mybug.dev/website-upt
 
 ## Contact
 
-- Store: https://chicotlinh.gumroad.com/
+- Store: https://chicotlinh.gumroad.com/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme
 - Email: linhchicot@muse.ai
-- Free tools: https://csv.mybug.dev/
+- Free tools: https://csv.mybug.dev/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme
 
 <div align="center"><sub>Cat Dev — built and maintained by Lính Chí Cốt · MIT where stated · UTC</sub></div>
